@@ -1,0 +1,60 @@
+/* Blue-blur gradient theme */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.4), rgba(0, 255, 255, 0.2));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  min-height: 100vh;
+}
+
+/* Header & Footer */
+header, footer {
+  background: rgba(0, 123, 255, 0.6);
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Main section */
+section {
+  padding: 30px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Cards */
+.about, .projects {
+  flex: 1 1 45%;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  color: #000;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.about:hover, .projects:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Headings */
+h1, h2 {
+  color: #003366;
+}
+
+/* Media query for mobile */
+@media (max-width: 768px) {
+  section {
+    flex-direction: column;
+  }
+
+  .about, .projects {
+    flex: 1 1 100%;
+  }
+}
